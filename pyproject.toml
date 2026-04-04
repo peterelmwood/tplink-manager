@@ -1,7 +1,7 @@
 [project]
 name = "tplink-manager"
 version = "0.1.0"
-description = "Add your description here"
+description = "A tool for managing and controlling TP-Link smart devices programmatically."
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
